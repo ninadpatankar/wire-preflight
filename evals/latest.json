@@ -1,0 +1,72 @@
+{
+  "acceptance": {
+    "R01": {
+      "passed": true,
+      "tests": [
+        "test_code_mismatch_and_missing_dropdown",
+        "test_code_unverified",
+        "test_missing_code",
+        "test_options_unknown"
+      ]
+    },
+    "R02": {
+      "passed": true,
+      "tests": [
+        "test_code_mismatch_and_missing_dropdown",
+        "test_current_authority_not_claimed"
+      ]
+    },
+    "R03": {
+      "passed": true,
+      "tests": [
+        "test_review_never_approved",
+        "test_incomplete_operator_attestation",
+        "test_scenario_not_bank_quoted"
+      ]
+    },
+    "R04": {
+      "passed": true,
+      "tests": [
+        "test_separate_and_deductible_fees",
+        "test_randomized_minimal_principal"
+      ]
+    },
+    "R05": {
+      "passed": true,
+      "tests": [
+        "test_exact_target_overshoot",
+        "test_randomized_minimal_principal"
+      ]
+    },
+    "R06": {
+      "passed": true,
+      "tests": [
+        "test_unknown_sensitive_field_not_printed",
+        "test_bad_check_type",
+        "test_money_not_floats_or_exponents",
+        "test_nonfinite_and_duplicate_keys",
+        "test_reject_outflow_code",
+        "test_malformed_scenario_label",
+        "test_oversized_json_integer_cli"
+      ]
+    },
+    "R07": {
+      "passed": true,
+      "tests": [
+        "test_cli_exit_codes_and_output"
+      ]
+    }
+  },
+  "errors": 0,
+  "failed": 0,
+  "manual_review_pending": [
+    "R02 current source interpretation",
+    "R06 threat model",
+    "R08 independent release review"
+  ],
+  "passed": 22,
+  "rounding_property_cases": 150,
+  "scope": "local offline synthetic evals; independent review not performed by this evaluator",
+  "skipped": 0,
+  "tests_run": 22
+}

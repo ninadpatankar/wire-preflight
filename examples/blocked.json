@@ -1,0 +1,12 @@
+{
+  "corridor": "USD-INR",
+  "expected_code": "P0006",
+  "selected_code": "P0009",
+  "sender_options": ["P0003", "P0009", "P0010"],
+  "target_inr": "250000.00",
+  "checks": {},
+  "scenarios": [
+    {"name": "base", "inr_per_usd": "80.00", "fee_separate_usd": "25.00", "fee_deducted_usd": "0.00", "fee_deducted_inr": "0.00", "quoted_by_bank": false},
+    {"name": "stress", "inr_per_usd": "79.40", "fee_separate_usd": "25.00", "fee_deducted_usd": "15.00", "fee_deducted_inr": "300.00", "quoted_by_bank": false}
+  ]
+}

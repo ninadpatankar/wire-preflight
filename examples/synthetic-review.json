@@ -1,0 +1,18 @@
+{
+  "corridor": "USD-INR",
+  "expected_code": "P0006",
+  "selected_code": "P0006",
+  "sender_options": ["P0006", "P0009"],
+  "target_inr": "250000.00",
+  "checks": {
+    "beneficiary_independently_confirmed": true,
+    "current_purpose_code_confirmed": true,
+    "sender_route_confirmed": true,
+    "receiver_route_confirmed": true,
+    "supporting_documents_confirmed": true,
+    "tracking_reference_process_confirmed": true
+  },
+  "scenarios": [
+    {"name": "base", "inr_per_usd": "80.00", "fee_separate_usd": "25.00", "fee_deducted_usd": "0.00", "fee_deducted_inr": "0.00", "quoted_by_bank": true}
+  ]
+}

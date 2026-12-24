@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wire-preflight"
+version = "0.1.0"
+description = "Offline privacy-first remittance preflight and FX fee scenario calculator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+wire-preflight = "wirepreflight.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["wirepreflight*"]
