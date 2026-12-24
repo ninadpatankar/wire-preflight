@@ -1,18 +1,27 @@
 # Wire Preflight
 
-> **Project status:** early, AI-assisted, human-directed local prototype. Independent local QA accepted the narrow scope (22 unit tests; executable acceptance suite and independent arithmetic oracle). Hosted CI, package-registry distribution and production deployment are not yet verified. See [validation and limitations](docs/LOCAL-VALIDATION.md).
+> **Project status:** early, AI-assisted, human-directed offline prototype. Independent review accepted the narrow synthetic scope. The audited revision passed 26 unit tests, seven mapped acceptance gates and 150 deterministic rounding cases in each of two hosted Python environments. The earlier arithmetic oracle checked 2,000 synthetic cases. [Hosted CI evidence and limits](docs/LOCAL-VALIDATION.md). No package-registry distribution, production deployment, or real banking integration is claimed.
 
 **Catch payment-purpose mismatches and fee assumptions before a human talks to a bank.** A dependency-free, privacy-first command-line checker for a narrow illustrative USD → INR remittance scenario. It never connects to a bank or payment network, holds credentials, verifies beneficiary identities, or executes a payment.
 
 ## Quick start
 
-Python 3.10+; no external packages are required.
+Python 3.10 or later. The source CLI uses only the standard library; Python 3.10 and 3.12 are the hosted test matrix. From the repository root:
 
     python -m wirepreflight examples/blocked.json
     python -m wirepreflight examples/synthetic-review.json
     python -m unittest discover -s tests -v
 
 The first example deliberately returns exit code **1**, because the receiving institution's expected code is missing from the supplied sender dropdown; the chosen code mismatches it. The only safe output is HOLD. The second is entirely fictional and returns **REVIEW_REQUIRED** (exit 0): all local checks were attested, not independently verified. Malformed input returns exit 2. For stdin, run `python -m wirepreflight -`.
+
+To install into an isolated environment from this source tree (the build may require downloading the pinned setuptools wheel):
+
+    python -m venv .venv
+    # Activate .venv using your platform’s instructions.
+    python -m pip install .
+    wire-preflight --help
+
+Only use fictional fixtures for examples. There is no PyPI publication; do not install an unrelated package with a similar name.
 
 ## What it does
 
@@ -71,4 +80,4 @@ All data remains local; no networking, logging service, credential store, teleme
 - Local UI accessible to nontechnical users.
 - Structured export of non-sensitive questions, never bank automation.
 
-MIT licensed original code. External sources are linked references; no affiliation or endorsement implied.
+MIT-licensed original project code, with AI assistance disclosed. External sources are linked references; no affiliation or endorsement implied. See [third-party build and runtime scope](provenance/THIRD-PARTY-NOTICES.md). Wire Preflight is a descriptive project title, not presented as a registered mark or bank product.

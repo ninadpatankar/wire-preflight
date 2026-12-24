@@ -1,6 +1,6 @@
 # Independent review handoff
 
-The project author has performed a local test pass, not independent QA. The release remains blocked pending independent code and product review.
+This is the historical handoff for the initial author-run evaluator, not the current independent QA decision. See [validation record](LOCAL-VALIDATION.md) for the later independent review and hosted evidence. The current-purpose, legal, and real-bank questions remain outside scope.
 
 Suggested review:
 1. Check PRD R01–R08 against actual code and evaluator mapping; challenge missing acceptance criteria.

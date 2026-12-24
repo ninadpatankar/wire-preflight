@@ -1,6 +1,6 @@
 # Product requirements: Wire Preflight v0.1
 
-Status: MVP locally implemented and self-tested. Independent PM and QA review required before publication. This PRD records the acceptance criteria for review of the initial implementation; any later feature must be planned and independently reviewed before release.
+Historical intake specification for the initial MVP, not a current test or release report. The source and hosted QA checkpoint has subsequently been independently reviewed within the synthetic scope; see [validation record](LOCAL-VALIDATION.md). Any later feature must be planned and independently reviewed before release.
 
 ## User problem
 Cross-border remittance forms expose purpose codes, bank-specific menus, opaque fee deductions and FX rates. A receiver may require a code unavailable in the sender UI. A user can accidentally choose an unrelated category or assume the amount sent equals the amount received. The product should expose these blockers before a human initiates a payment, not route money.
@@ -28,7 +28,7 @@ Payment execution, connecting to real bank accounts, transaction-specific code r
 - 150/150 deterministic generated rounding scenarios meet target minimally.
 - 0 network dependencies or network calls; no sensitive data in public fixtures.
 - Independent code, threat model, financial semantics and source review completed; any critical/high findings resolved.
-- Real runtime: Python CLI and unittest. Mock inputs: fictional fees, rate, institution attestations. CI defined, not run remotely. No bank API or UI tested.
+- Real runtime: Python CLI and unittest. Mock inputs: fictional fees, rate, institution attestations. The initial PRD assumed local CI only; subsequent hosted evidence is recorded separately. No bank API or UI tested.
 
 ## Roadmap
 Versioned official rule packs, more corridors, uncertainty range sensitivity, human-centric accessible UI. Every expansion requires source verification and separate acceptance/eval cases.
